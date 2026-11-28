@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Opportunity Wire (test fixture)</title>
+    <link>https://example.org/</link>
+    <description>Fixture feed 2: one exact repeat, one re-announcement, two genuinely new items</description>
+    <item>
+      <title>Nova Grant Program Opens Applications for Indie Builders</title>
+      <link>https://example.org/nova-grant</link>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+      <description>The Nova Foundation is giving grants to indie builders working on open tools. Awards range from 5000 to 25000 dollars, and applications stay open until mid December. Solo founders and small teams are eligible.</description>
+    </item>
+    <item>
+      <title>CityHack 2026 Hackathon Extends Registration Deadline - Prize Pool Still $10,000</title>
+      <link>https://example.org/cityhack-update</link>
+      <pubDate>Tue, 24 Nov 2026 07:00:00 GMT</pubDate>
+      <description>CityHack returns this spring with a 48 hour hackathon for student and indie teams. The prize pool is 10000 dollars across three tracks, and registration now closes two weeks later than planned. Mentors from local startups will judge the final demos.</description>
+    </item>
+    <item>
+      <title>Polaris AI Residency Applications Now Open</title>
+      <link>https://example.org/polaris-residency</link>
+      <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
+      <description>The Polaris residency hosts twelve researchers for three months to prototype agent tooling with compute provided. Residents receive housing and a stipend, and the program ends with a public demo day in March.</description>
+    </item>
+    <item>
+      <title>Open Source Maintainers Fund Announces New Grants Round</title>
+      <link>https://example.org/maintainers-fund</link>
+      <pubDate>Tue, 24 Nov 2026 05:00:00 GMT</pubDate>
+      <description>A new funding round for maintainers of critical open source infrastructure opens this week. The fund distributes small unrestricted grants to individual maintainers, with a lightweight application and decisions within fourteen days.</description>
+    </item>
+  </channel>
+</rss>

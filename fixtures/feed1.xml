@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Opportunity Wire (test fixture)</title>
+    <link>https://example.org/</link>
+    <description>Fixture feed 1 for the DawnPatrol smoke test</description>
+    <item>
+      <title>Nova Grant Program Opens Applications for Indie Builders</title>
+      <link>https://example.org/nova-grant</link>
+      <pubDate>Mon, 23 Nov 2026 08:00:00 GMT</pubDate>
+      <description>The Nova Foundation is giving grants to indie builders working on open tools. Awards range from 5000 to 25000 dollars, and applications stay open until mid December. Solo founders and small teams are eligible.</description>
+    </item>
+    <item>
+      <title>CityHack 2026: 48-Hour Hackathon With $10,000 Prize Pool</title>
+      <link>https://example.org/cityhack</link>
+      <pubDate>Mon, 23 Nov 2026 09:30:00 GMT</pubDate>
+      <description>CityHack returns this spring with a 48 hour hackathon for student and indie teams. The prize pool is 10000 dollars across three tracks, and registration closes at the end of the month. Mentors from local startups will judge the final demos.</description>
+    </item>
+    <item>
+      <title>Weekly Roundup: New Bug Bounty Programs Announced</title>
+      <link>https://example.org/roundup-12</link>
+      <pubDate>Sun, 22 Nov 2026 18:00:00 GMT</pubDate>
+      <description>Three new bug bounty programs opened this week covering web applications and smart contracts. Rewards reach 50000 dollars for critical findings, and all three accept reports from independent researchers worldwide.</description>
+    </item>
+    <item>
+      <title>Harbor Fellowship for Open Source Maintainers</title>
+      <link>https://example.org/harbor-fellowship</link>
+      <pubDate>Sat, 21 Nov 2026 12:00:00 GMT</pubDate>
+      <description>The Harbor Fellowship supports open source maintainers with a monthly stipend and mentoring for six months. Applicants must maintain a project with active users and submit a short plan for the fellowship period.</description>
+    </item>
+  </channel>
+</rss>
