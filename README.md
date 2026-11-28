@@ -24,7 +24,9 @@ Built for **Fly.io Hacksgiving 2026**.
 3. **Filter by memory** — exact dedup by canonical URL hash, then semantic dedup:
    Pinecone similarity search over everything ever reported (local fallback: token
    Jaccard over a JSON file on the Sprite's persistent disk).
-4. **Summarize** — Gemini free tier (AI Studio key, no billing) writes a 1–2 sentence
+4. **Summarize** — Gemini free tier writes a 1–2 sentence (via the Gemini
+   Sprites Connector in production — no key inside the Sprite — or a direct
+   AI Studio key locally)
    summary + "why it matters" per item. No key? A deterministic extractive fallback
    keeps the pipeline fully working.
 5. **Serve & remember** — the briefing is stored on the Sprite's persistent disk and
@@ -48,6 +50,7 @@ extractive summaries. Keys only upgrade parts:
 | Env var | Upgrades |
 |---|---|
 | `GEMINI_API_KEY` | LLM summaries (Gemini free tier, from Google AI Studio) |
+| `SPRITES_GATEWAY_GEMINI_BASE` | LLM summaries via the Sprites Connector — no key inside the Sprite (production) |
 | `MEMORY_BACKEND=pinecone` + `PINECONE_API_KEY` | Semantic memory via Pinecone direct API (local dev) |
 | `SPRITES_GATEWAY_PINECONE_BASE` | Semantic memory via the Sprites Connector — no key inside the Sprite (production) |
 | `TAVILY_API_KEY` / `SPRITES_GATEWAY_TAVILY_BASE` | Web-search augmentation via Tavily (direct or connector) |
